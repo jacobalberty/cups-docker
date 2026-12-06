@@ -13,7 +13,7 @@ ARG LIBCUPSFILTERS_VERSION=2.1.2
 # renovate: datasource=github-releases depName=OpenPrinting/cups-filters
 ARG FILTERS_VERSION=2.0.1
 # renovate: datasource=github-releases depName=qpdf/qpdf extractVersion=^v(?<version>.+)$
-ARG QPDF_VERSION=12.4.2
+ARG QPDF_VERSION=12.4.3
 
 ENV PREFIX=/usr/local/docker
 ENV VOLUME=/config
