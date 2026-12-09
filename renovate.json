@@ -4,7 +4,9 @@
     "config:recommended",
     "customManagers:dockerfileVersions"
   ],
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "labels": [
     "dependencies"
   ],
